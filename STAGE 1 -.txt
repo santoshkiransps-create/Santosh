@@ -1,0 +1,10 @@
+STAGE 1 -
+working directory : the actual folder in which you are having file
+
+
+STAGE 2 -
+staging area : this tell which files have been modified or changed (the files which are present in your staging area are the only one which gets uploaded to your GitHub)
+
+
+STAGE 3 - 
+repository stage : folder where you store all you project related
